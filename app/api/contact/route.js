@@ -5,7 +5,7 @@ import nodemailer from "nodemailer";
 const MONGO_URI = "";
 
 const EMAIL_USER = "kushwahaabhi101@gmail.com";
-const EMAIL_PASS = "jlyn eqwb leef hccr";
+const EMAIL_PASS = "zyuo zmjf yklr tdlk";
 
 // Define a contact schema
 const contactSchema = new mongoose.Schema(
