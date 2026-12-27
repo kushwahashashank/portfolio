@@ -19,7 +19,6 @@
     "mongodb": "^6.9.0",
     "mongoose": "^8.6.3",
     "next": "^14.2.3",
-    "node": "^18.20.3",
     "nodemailer": "^6.9.15",
     "react": "^18",
     "react-dom": "^18",
